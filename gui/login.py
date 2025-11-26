@@ -1,5 +1,6 @@
 from tkinter import *
 from crud_usuario import UsuarioCRUD
+from gui.ventana_registro import ventana_registro
 
 def ventana_login():
     root = Tk()
@@ -25,17 +26,16 @@ def ventana_login():
         user = crud.verificar_login(email, password)
 
         if user:  # login correcto
-            root.destroy()  # cerrar login
+            root.destroy()
             if user[2] == "cliente":
                 from gui.ventana_cliente import ventana_cliente
-                ventana_cliente(user[0], user[1])  # id y nombre
+                ventana_cliente(user[0], user[1])
             elif user[2] == "vendedor":
                 from gui.ventana_vendedor import ventana_vendedor
                 ventana_vendedor(user[0], user[1])
-        else:
-            resultado_label.config(text="Credenciales incorrectas")
 
     Button(root, text="Entrar", command=login).pack(pady=10)
+    Button(root, text="Registrarse", command=ventana_registro).pack(pady=5)
 
     root.mainloop()
 
