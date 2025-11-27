@@ -7,16 +7,16 @@ Simula una tienda basica con **login, registro de clientes, roles (cliente y ven
 
 ## Funcionalidades principales
 
-✔ Inicio de sesion con validacion en MySQL  
-✔ Registro de nuevos clientes  
-✔ Control de acceso segun el tipo de usuario  
-✔ Cliente:
+Inicio de sesion con validacion en MySQL  
+Registro de nuevos clientes  
+Control de acceso segun el tipo de usuario  
+Cliente:
 - Ver productos
 - Agregar al carrito
 - Ver total del carrito
 - Confirmar compra (se guarda en tabla `compras`)
 
-✔ Vendedor:
+Vendedor:
 - Publicar nuevos productos
 - Ver productos publicados
 - Editar productos
